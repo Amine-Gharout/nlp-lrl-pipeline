@@ -71,10 +71,6 @@ Throughout the codebase, variables frequently list paths to `kab` (Tamazight) or
 
 Contributions are welcome! Please open an issue or submit a pull request for any improvements or bug fixes.
 
-## Acknowledgements
-
-This work was completed during a research internship at the **CEDRIC Laboratory** at **Le Cnam (Conservatoire National des Arts et Métiers) de Paris**, focusing on the preservation and digitization of Low-Resource Languages, starting with the Tamazight language. Special thanks to the open-source community for tools like NLLB, CTranslate2, and LangChain that made this pipeline possible.
-
 ## License
 
 This project is open-source and available under the [MIT License](LICENSE).
